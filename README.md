@@ -43,4 +43,4 @@ Objective: Make the project deployable in a production-like environment.
 - [ ] Configure HTTPS and domain access.
 - [ ] Add CI/CD using GitHub Actions.
 - [ ] Document setup, architecture and deployment in README.
-- [ ] Create a final GitHub relea
+- [ ] Create a final GitHub release
